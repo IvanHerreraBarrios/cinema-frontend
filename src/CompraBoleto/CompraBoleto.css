@@ -1,0 +1,53 @@
+/* Fondo oscuro para toda la pantalla */
+body, html, #root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #1a001a; /* morado oscuro */
+    font-family: Arial, sans-serif;
+}
+
+/* Asiento seleccionado */
+.asiento-seleccionado {
+    background-color: #ff8c00; /* naranja brillante */
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.compra-boleto-container {
+    display: grid;
+    grid-template-columns: repeat(10, 60px); /* 10 asientos por fila */
+    gap: 15px 15px; /* espacio entre asientos */
+    justify-content: center;
+    padding: 50px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* Botones de asiento */
+.asiento {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px; /* forma de asiento */
+    border: 2px solid #fff;
+    font-weight: bold;
+    color: #fff;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Colores según disponibilidad */
+.asiento-disponible {
+    background-color: #6a0dad; /* morado brillante */
+    cursor: pointer;
+}
+
+.asiento-ocupado {
+    background-color: #555; /* gris oscuro */
+    cursor: not-allowed;
+}
+
+/* Efecto hover solo en disponibles */
+.asiento-disponible:hover {
+    transform: scale(1.1);
+    background-color: #8a2be2; /* azul-violeta */
+}
